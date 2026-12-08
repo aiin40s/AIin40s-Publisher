@@ -1,6 +1,6 @@
 ---
 name: video-director
-description: Use when the user wants to plan, script, storyboard or direct a short video (TikTok / Reels / YouTube Shorts, 9:16, 15-90 s), especially AI-generated video for the AIin40s channel. Turns a raw idea into a directed video - hook, script, storyboard, camera moves, captions, sound, AI-generation prompts and an edit timeline - instead of "pretty pieces with no story". Triggers on "اعمل فيديو", "سكريبت", "ستوري بورد", "فكرة فيديو", "director", "storyboard", "shot list", "video prompt".
+description: Use when the user wants to plan, script, storyboard, direct or build a short video or a 3D product / brand spec ad (TikTok / Reels / YouTube Shorts, 9:16, 15-90 s), especially AI-generated video for the AIin40s channel. Turns a raw idea into a directed video - hook, script, storyboard, camera moves, captions, sound, AI-generation prompts and an edit timeline - instead of "pretty pieces with no story". Triggers on "اعمل فيديو", "سكريبت", "ستوري بورد", "فكرة فيديو", "director", "storyboard", "shot list", "video prompt".
 ---
 
 # Video Director
@@ -26,7 +26,7 @@ Do these steps in order. Do not skip to prompts before the story exists.
 - **Idea** in one sentence. **Audience** (default: Arabic speakers curious about AI, Egyptian dialect).
 - **Platform & length** (default: TikTok/Shorts, 9:16, 30-60 s).
 - **Goal**: views, followers, comments (CTA keyword), or sales.
-- **Mode**: AI-footage or motion-graphics (code-built) - see "Two production modes".
+- **Mode**: AI-footage, motion-graphics (code-built) or 3D product - see "Production modes".
 - **Assets / tools available**: face on camera or not, voice-over (own voice or AI TTS), which AI video/image tools, editor (CapCut by default).
 
 ### 2. One-line story
@@ -77,6 +77,7 @@ For every shot give a ready-to-paste prompt:
 - Music: name the mood + BPM range; cut shots on beats at turning points.
 - SFX: whoosh on transitions, soft click on UI, ambient (wind, birds) on "quiet" shots.
 - Duck music under VO; let music swell at the turn and fade on "let go".
+- Follow the **Sound design rules** section below (measured on reference ads) and write a **sound cue sheet**: one row per cue with time, type, and the visual event it is locked to.
 
 ### 9. Edit timeline
 Give the editor a step list (CapCut by default): import order, durations, transitions (prefer simple cuts / cross-dissolve; no flashy presets), where captions go, where the beat drops, export 1080x1920, 30 fps.
@@ -89,12 +90,60 @@ Give the editor a step list (CapCut by default): import order, durations, transi
 - [ ] No text requested inside generated images.
 - [ ] Ends on one line + one CTA.
 - [ ] Top claim sticker + bottom CTA sticker + series label are set (see Packaging).
+- [ ] Brand ads: one hero object on a journey (not a spec list), tagline + logo end card, "spec ad - not affiliated" note, signature card.
+- [ ] Sound cue sheet exists: one SFX per action, drop on the reveal, steady level, quiet ending.
+- [ ] 3D: preview sheet checked - product never hidden by captions, idle motion on every held shot.
 - [ ] Nothing promises results that the tools can't deliver; flag anything that needs a paid tool and its rough cost.
 
-## Two production modes - pick one in the brief
+## Production modes - pick one in the brief
 
 1. **AI-footage mode** - shots are generated images/clips (Midjourney/Flux/Kling/Veo/etc.), assembled in an editor. Use steps 6-9 as written.
 2. **Motion-graphics mode (code-built)** - Claude writes the animation itself (HTML/CSS/JS with GSAP, Remotion, or HyperFrames), rendered to MP4 (e.g. Playwright screenshots + ffmpeg, or the framework's renderer). No After Effects, no keyframes. This is what the top "Claude made this" channels actually post: kinetic typography, animated UI mockups (search bars, chat boxes, cursors, cards), fake product promos, 3D-feeling camera moves over flat layers, pixel/voxel characters. In this mode replace "generation prompts" with a **scene spec per shot**: elements on screen, their entry/exit animation, easing, duration, and the effect name from the library below. Fully editable and re-renderable - "fix this transition, lower that whoosh, hold the ending one beat longer" is just a code change.
+
+3. **3D product mode (code-built 3D)** - the product is a real 3D model (three.js in the browser, or Blender driven by Claude through a Blender MCP), lit with an environment map, and filmed by a moving virtual camera. Text and UI stay as an HTML overlay on top of the WebGL canvas. Use it for any physical product: phone, shoe, bottle, box. See **3D product playbook**.
+
+## Brand / spec-ad structure (learned from Riccardo Bosso's spec ads: Amazon, adidas, WhatsApp)
+
+The best spec ads are **not spec lists**. They follow **one object on a journey**, and the brand promise is said by the journey itself:
+- *Amazon (≈30k comments):* search → product card → add to cart → route lights up across a 3D city map → the box arrives and its lid "smiles" → "Everything you love. From A to Z." → logo.
+- *WhatsApp:* logo ring → type a message → the bubble flies off the phone, orbits the night-side Earth, locks ("Locked end to end") → lands on the other phone → "Two blue ticks, and they're already calling." → "Message privately." + logo.
+- *adidas:* one shoe, heritage line ("Born on the pitch, made for the street") → brand slogan.
+
+Rules:
+1. Pick **the hero object** (the message, the package, the shoe, the photo the camera takes) and keep it on screen through every shot - it *is* the visual thread.
+2. Each feature = **one moment of the journey**, shown, not listed (encryption = a lock closing on the bubble; fast delivery = the route drawing itself). A spec number may appear, but only as a caption on that moment.
+3. **VO = 5-7 short lines, 12-15 s of speech** in a 17-22 s ad. Present tense, second person, no adjectives pile-up.
+4. End card: **tagline → logo → (silence) → "made by <you>" signature on black.** The signature card is your brand; reuse it on every video.
+5. Spec ads of real brands: add "Spec ad - not affiliated with <brand>" on the end card (small, bottom) - every reference ad did.
+6. For a phone ad the journey can be: a photo taken in the dark (camera) → it appears on the bright screen outdoors (display) → you keep shooting all day (battery) → it ends in someone's hand. Specs ride on those moments.
+
+## Proof formats ("how it was made")
+
+Audiences believe the result more when they see the machinery. Formats that worked:
+- **Split screen, final on top / clay render below:** the finished shot above, the same shot as a grey untextured 3D viewport (Blender "Camera Perspective") below, perfectly in sync. Label: "Claude + Blender".
+- **Monitor-in-the-room:** the ad plays on a monitor by a window, and the laptop in front shows the edit timeline. Top label: tool combo ("OPUS 5.5 + KATANA = 😎"); bottom sticker: "Prompt Below ⬇".
+- **Screen-recorded walkthrough:** the result plays first (5-7 s), then "Here's how." and 3-5 fast steps of the real UI (connector URL, prompt typed, files generated), then the result again, then the CTA.
+- **Before / after timer:** two progress bars or stopwatches ("AI Generate only: 6 re-rolls · 40 min" vs "AI Generate + AI Edit: 20 min"). Numbers make the claim concrete.
+
+## Sound design rules (measured on 4 reference reels)
+
+- **Tempo is slow under VO:** 74-83 BPM for narrated ads; fast (~120+) only for no-VO showcases.
+- **Level is steady:** the mix stays within about ±3 dB for the whole ad. No sudden loud parts except the deliberate drop.
+- **One SFX per on-screen action:** an onset every 0.5-1 s - a click when a button is pressed, ticks while text types, a whoosh when something flies, a pop/chime when something lands or a tick turns blue, a soft lock "clack". Silence between actions is fine; random SFX is not.
+- **The drop = the reveal:** when the finished result/hero shot plays, the low end jumps (bass share went from ~10% to 40-50% of the energy in the reference) - kick + sub enter exactly on that cut.
+- **VO on top, always intelligible:** music ducked ~8-12 dB under the voice; VO lines start on a beat.
+- **End:** tagline + logo with a final hit, then 1-2 s of near-silence on the black signature card.
+- Use **our own** generated sounds or royalty-free libraries (Pixabay, CapCut library). Never reuse music/SFX ripped from reference videos - copyright mutes or takes the post down.
+
+## 3D product playbook (learned building the HONOR 400 ad)
+
+- **Model:** use a real GLB model if available (Sketchfab / TurboSquid ~USD 10-50 for a phone); otherwise build a procedural one at true scale (cm): extruded rounded-rect body with bevel, back-glass plane with a canvas texture (colour gradient + logo), screen plane with a live canvas texture, raised camera island + lens cylinders + iridescent lens domes, side buttons.
+- **Materials:** metal frame `metalness .9-1, roughness .15-.3, clearcoat`; back glass `clearcoat 1, roughness .3-.45`; lenses near-black with `iridescence`; screen = unlit (`MeshBasicMaterial`, `toneMapped:false`) so it glows. Light with an environment map (RoomEnvironment/HDRI) + warm key + strong rim from behind; let the rim intensity and key position drift slowly so metal always shimmers ("live" feel).
+- **Make it move like a camera crew, not a slideshow:** macro on the lenses behind the hook text, spin-in reveal with overshoot, dolly into a detail, profile turn to show thickness, 360° turntable, colours as several models in a row, slow pull-back to finish. Add a tiny idle float/sway on every held shot - a perfectly still model looks dead.
+- **Framing math (avoid text overlapping the product):** with a vertical FOV `f` and camera distance `d`, one world unit = `960 / (d·tan(f/2))` px on a 1920-px frame. Decide the pixel box the product must occupy (e.g. 400-1350 px when captions sit at 1440+), then solve for the product's y offset and `d`. Check a preview sheet of ~12 frames before the full render.
+- **Screen content tells the story:** wake the screen from black to a photo (brightness ramp), fill it during charging, show the UI the VO talks about.
+- **Render pipeline:** serve the page over local HTTP (ES modules), drive `render(t)` deterministically per frame with Playwright, screenshot JPEG at 30 fps, split frames across 3 workers, then `ffmpeg -framerate 30 ... -c:v libx264 -crf 18 -pix_fmt yuv420p` and mux the audio. Software WebGL ≈ 0.7 s/frame at 1080×1920.
+- **Upgrade path:** Blender via MCP for real shadows, ground reflections and clay-render proof shots; three.js for speed and full code control.
 
 ## Effects library (motion-graphics vocabulary)
 
@@ -129,6 +178,8 @@ Data: @skill.stack.store, Dec 2026 - 130 videos, median ~1k views; the top 5 too
 - **Screen-in-a-room frame:** the animation plays on a laptop/monitor filmed in a dark, warm-lit room. Feels real, hides small render flaws, and says "made on a computer by a person".
 - **Top sticker caption (white box, 1-2 lines + emoji)** with the claim; **bottom sticker** with the CTA ("Skill in my bio🔗"). Same position every video = brand.
 - **Series label** ("Tutorial 1", "1 Claude Skill") turns one video into a series and makes people follow for part 2.
+- **Comment-keyword CTA is the growth engine:** "Comment 'Amazon' for the prompt" got ~30k comments on ~27k likes - more comments than likes. Offer something concrete (the prompt, the file, the link) for a brand-named keyword.
+- **Monetisation seen:** sponsored tutorials for AI tools (Higgsfield, Buzzy, CapCut Web) built in the same formats - the spec ads are the portfolio that wins those deals.
 - **Stacked CTAs:** comment keyword → DM, link in bio, pinned comment. Use a different keyword per video to measure which video drove the comments.
 - Long narrative (≈2 min) can outperform shorts when every line is a hook; showcases work best under 45 s.
 
