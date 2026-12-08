@@ -145,6 +145,16 @@ Audiences believe the result more when they see the machinery. Formats that work
 - **Render pipeline:** serve the page over local HTTP (ES modules), drive `render(t)` deterministically per frame with Playwright, screenshot JPEG at 30 fps, split frames across 3 workers, then `ffmpeg -framerate 30 ... -c:v libx264 -crf 18 -pix_fmt yuv420p` and mux the audio. Software WebGL ≈ 0.7 s/frame at 1080×1920.
 - **Upgrade path:** Blender via MCP for real shadows, ground reflections and clay-render proof shots; three.js for speed and full code control.
 
+### "Desk + window light" look (learned from the three.js "I make things move" reel)
+The reel that looked most "real": one object (a sheet of paper) on a desk, low grazing camera, sunlight through a window, and a checklist whose ticks trigger effects. Recipe:
+- **Put the product on a surface, not in a void.** A desk plane with a subtle noise texture, `receiveShadow`, warm fog for the far edge. Contact shadow under the product sells the realism more than any material tweak.
+- **Window gobo = real moving shadows.** Directional key light with `castShadow` (PCFSoft, 2048 map), and between it and the desk an *invisible* wall with a window opening + mullions (`MeshBasicMaterial({colorWrite:false, depthWrite:false})`, `castShadow:true`). It only casts shadows: you get a lit window patch with bar stripes. Slide the wall slowly along its own plane so the light drifts; sweep it fast for a "sunlight" beat. Turn ambient down (`scene.environmentIntensity≈0.3`, weak hemisphere) or the shadows wash out.
+- **Shallow depth of field:** EffectComposer → RenderPass (MSAA render target, `samples:4`) → BokehPass (focus = camera-to-product distance each frame, aperture ≈0.0013, maxblur ≈0.012) → OutputPass. Costs ~+40 % render time; worth it.
+- **Checklist structure:** the product's own screen shows 3-4 benefits with empty boxes; one box ticks per beat (≈1 s at 60 BPM) and the tick *triggers* a physical effect: camera → flip over to show the lenses + flash pop; brightness → sunlight sweep + exposure lift; colours → barrel roll with colour change + 2-3 lagging translucent colour "ghost" copies (the smear); battery → bar fills, then the product launches.
+- **Escalate to a second world, then come home:** at the last tick the object launches, cut on the motion to a sky with blocky clouds and giant extruded 3D letters/numbers (TextGeometry, white faces + saturated blue sides); fly the product *through* a letter's hole, white flash, land back on the desk with a thud. End frame ≈ start frame so the reel loops.
+- **Layout:** black band on top with the hook in big white text, the 4:5 scene in the middle, a thin black band at the bottom for CTA + disclaimer - reads like a native "look what AI made" post.
+- **Sound:** ~60 BPM soft bed at a flat level (reference: 62 BPM, loudness steady within ±1 dB), one SFX per action (pen tick on each box, whoosh on lift, shutter on flash, thud on landing, shimmer for light, riser for the battery, wind in the sky), drums drop out in the sky section and return on landing.
+
 ## Effects library (motion-graphics vocabulary)
 
 Name the effect per shot so it can be built and reused. Names seen on the reference channel; the descriptions are our working definitions:
