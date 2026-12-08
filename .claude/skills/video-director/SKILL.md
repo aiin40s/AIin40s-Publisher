@@ -26,6 +26,7 @@ Do these steps in order. Do not skip to prompts before the story exists.
 - **Idea** in one sentence. **Audience** (default: Arabic speakers curious about AI, Egyptian dialect).
 - **Platform & length** (default: TikTok/Shorts, 9:16, 30-60 s).
 - **Goal**: views, followers, comments (CTA keyword), or sales.
+- **Mode**: AI-footage or motion-graphics (code-built) - see "Two production modes".
 - **Assets / tools available**: face on camera or not, voice-over (own voice or AI TTS), which AI video/image tools, editor (CapCut by default).
 
 ### 2. One-line story
@@ -87,7 +88,49 @@ Give the editor a step list (CapCut by default): import order, durations, transi
 - [ ] VO word count fits the duration.
 - [ ] No text requested inside generated images.
 - [ ] Ends on one line + one CTA.
+- [ ] Top claim sticker + bottom CTA sticker + series label are set (see Packaging).
 - [ ] Nothing promises results that the tools can't deliver; flag anything that needs a paid tool and its rough cost.
+
+## Two production modes - pick one in the brief
+
+1. **AI-footage mode** - shots are generated images/clips (Midjourney/Flux/Kling/Veo/etc.), assembled in an editor. Use steps 6-9 as written.
+2. **Motion-graphics mode (code-built)** - Claude writes the animation itself (HTML/CSS/JS with GSAP, Remotion, or HyperFrames), rendered to MP4 (e.g. Playwright screenshots + ffmpeg, or the framework's renderer). No After Effects, no keyframes. This is what the top "Claude made this" channels actually post: kinetic typography, animated UI mockups (search bars, chat boxes, cursors, cards), fake product promos, 3D-feeling camera moves over flat layers, pixel/voxel characters. In this mode replace "generation prompts" with a **scene spec per shot**: elements on screen, their entry/exit animation, easing, duration, and the effect name from the library below. Fully editable and re-renderable - "fix this transition, lower that whoosh, hold the ending one beat longer" is just a code change.
+
+## Effects library (motion-graphics vocabulary)
+
+Name the effect per shot so it can be built and reused. Names seen on the reference channel; the descriptions are our working definitions:
+- **Kinetic type** - words animate in one by one on the beat; the key word scales/changes colour.
+- **Live Cursor** - a mouse cursor moves and clicks UI elements as if a person is using it.
+- **Typing box** - a prompt/search box types the line letter by letter ("What should we make?" → "make a…").
+- **Clone Row** - a card/row duplicates into a list or grid.
+- **Day Dial / Orbit Ring** - items rotate around a centre or along a dial.
+- **Layer Explode** - a flat UI separates into floating 3D layers.
+- **Sketch Words** - text drawn as a hand stroke.
+- **Blade Slice / Paper Tear** - the frame is cut or torn to reveal the next scene.
+- **Rack Focus / Dolly Zoom** - fake depth: blur shifts between layers / background stretches while subject holds.
+- **Impact Frame** - 2-4 frame flash/freeze on the punch line.
+- **Letter Dive** - camera flies into a letter or screen to enter the next scene.
+- **Comment Drop / Voice Note / Post Wall** - social-UI elements (comments, voice notes, posts) dropping in as proof.
+- **Blow Away** - text or objects scatter like dust on the exit ("let go").
+
+## Hook formulas that worked
+
+Data: @skill.stack.store, Dec 2026 - 130 videos, median ~1k views; the top 5 took ~75% of all views.
+- **"Wrong question" (340k views, 2 min):** "This video went viral and everyone asks: what's the prompt? Wrong question." Contradict the obvious question in the first 7 s.
+- **"What if X could make videos like mine?" (89k):** a promise + "Watch." then the proof plays.
+- **Pure showcase, no talking (231k and 162k):** a polished fake product promo (one feature every ~2 s) or a 12 s UI loop. The quality *is* the hook; the caption on top carries the claim ("Claude Cooked 🔥", "No After Effects, Claude is enough 🔥").
+- **List of named effects (146k, 26 s):** fast cuts, each effect shown for ~1-2 s with its name spoken - feels like a menu, drives "I want that" comments.
+- **Self-proof line, always:** "This video you're watching? Made with that same file."
+- **Name the enemy:** "you get slop", "pretty pieces, not a story", "not an editor, not a team".
+- Short punchy VO lines (2-5 words) with heavy pauses beat long sentences.
+
+## Packaging (how the post looks in the feed)
+
+- **Screen-in-a-room frame:** the animation plays on a laptop/monitor filmed in a dark, warm-lit room. Feels real, hides small render flaws, and says "made on a computer by a person".
+- **Top sticker caption (white box, 1-2 lines + emoji)** with the claim; **bottom sticker** with the CTA ("Skill in my bio🔗"). Same position every video = brand.
+- **Series label** ("Tutorial 1", "1 Claude Skill") turns one video into a series and makes people follow for part 2.
+- **Stacked CTAs:** comment keyword → DM, link in bio, pinned comment. Use a different keyword per video to measure which video drove the comments.
+- Long narrative (≈2 min) can outperform shorts when every line is a hook; showcases work best under 45 s.
 
 ## Output format
 
