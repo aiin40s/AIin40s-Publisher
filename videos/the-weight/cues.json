@@ -1,0 +1,247 @@
+[
+ {
+  "t": 0.4,
+  "file": "foley/pencil_writing_on_paper_02a527ba.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 5.62,
+  "file": "whoosh/swoosh_3_d81d654b.wav",
+  "db": -20,
+  "align": "peak",
+  "max": 1.5
+ },
+ {
+  "t": 11.253,
+  "file": "click/sfx_ui_button_click_ea9dc47e.wav",
+  "db": -22,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 13.595,
+  "file": "foley/desk_thud_wav_d433de54.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 14.99,
+  "file": "paper/paper_flip_1_wav_9f6c8594.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 16.15,
+  "file": "paper/paper_flip_2_wav_43e2d82b.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 17.645,
+  "file": "paper/paper_flip_3_wav_bbca2d79.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 18.864,
+  "file": "paper/paper_flip_1_wav_9f6c8594.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 19.064,
+  "file": "paper/paper_flip_2_wav_43e2d82b.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 21.277,
+  "file": "foley/pencil_writing_on_paper_02a527ba.wav",
+  "db": -22,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 24.196,
+  "file": "impact/cinematic_impact_2e291c8c.wav",
+  "db": -16,
+  "align": "onset",
+  "max": 2.5
+ },
+ {
+  "t": 25.748,
+  "file": "chime/computer_chimes_program_start_aif_51dd2790.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 27.458,
+  "file": "type/keyboard_typing_tapping_wav_39e8de14.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 2.0
+ },
+ {
+  "t": 28.256,
+  "file": "chime/chime_notification_adb6e260.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 30.789,
+  "file": "foley/pencil_writing_on_paper_02a527ba.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 32.271,
+  "file": "whoosh/little_whoosh_3_96814a80.wav",
+  "db": -22,
+  "align": "peak",
+  "max": 1.5
+ },
+ {
+  "t": 39.073,
+  "file": "foley/thud1_wav_99d31884.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 39.351,
+  "file": "foley/thud1_wav_99d31884.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 39.628,
+  "file": "foley/thud1_wav_99d31884.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 39.906,
+  "file": "foley/thud1_wav_99d31884.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 40.713,
+  "file": "riser/riser_96a9062b.wav",
+  "db": -22,
+  "align": "onset",
+  "max": 1.3
+ },
+ {
+  "t": 42.495,
+  "file": "impact/boom_impact_2_4c99d7d3.wav",
+  "db": -17,
+  "align": "onset",
+  "max": 2.5
+ },
+ {
+  "t": 47.143,
+  "file": "click/chess_pieces_hitting_wooden_board_wav_371af256.wav",
+  "db": -19,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 50.215,
+  "file": "click/chess_pieces_hitting_wooden_board_wav_371af256.wav",
+  "db": -22,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 51.681,
+  "file": "chime/wind_chime_g_003_wav_435c172f.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 55.504,
+  "file": "whoosh/swipe_whoosh_b7ae7822.wav",
+  "db": -23,
+  "align": "peak",
+  "max": 1.5
+ },
+ {
+  "t": 57.88,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 58.28,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 58.68,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 59.08,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 59.48,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 60.579,
+  "file": "impact/sub_a_2_secs_wav_244b0713.wav",
+  "db": -18,
+  "align": "onset",
+  "max": 2
+ },
+ {
+  "t": 61.985,
+  "file": "foley/drop06_wav_c73fcf52.wav",
+  "db": -22,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 69.624,
+  "file": "chime/fantasy_ui_button_3_wav_4beec0d4.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 70.916,
+  "file": "whoosh/space_swoosh_brighter_7941e04f.wav",
+  "db": -23,
+  "align": "peak",
+  "max": 1.5
+ }
+]
