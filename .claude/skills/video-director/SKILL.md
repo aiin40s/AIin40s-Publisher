@@ -135,6 +135,11 @@ Audiences believe the result more when they see the machinery. Formats that work
 - **End:** tagline + logo with a final hit, then 1-2 s of near-silence on the black signature card.
 - Use **our own** generated sounds or royalty-free libraries (Pixabay, CapCut library). Never reuse music/SFX ripped from reference videos - copyright mutes or takes the post down.
 
+### Real recorded sounds (Openverse + RealSFX)
+- Prefer real recordings over numpy-synthesized SFX. Our CC0 library lives in `assets/sfx/` (whoosh, impact, foley thuds, riser, pop, click, chime, camera shutter, paper, wind ambience, glitch), with `catalog.csv` (types) and `CREDITS.csv`.
+- Need a sound that's missing: `python tools/openverse_sfx.py search "<words>"`, then `fetch "<words>" --type <whoosh|impact|riser|pop|chime|click|camera|paper|foley|ambience|glitch> --n 3 --max-dur 4`. CC0 only, so it's safe for commercial and sponsored posts.
+- Placement: write the ad's cue list as JSON (`[{"t":2.0,"type":"click"},{"t":2.05,"type":"whoosh","len":0.7},{"t":3.95,"type":"thump"}...]`); the times are already known from `render(t)`. Then either mix it ourselves, or let the RealSFX skill (github.com/Clipwing/skills, installed with `tools/install-real-sfx.sh` once the user allows it) pick, level-match and place real sounds with `from_cues.py` → `mix.py`, keeping our music bed.
+
 ## 3D product playbook (learned building the HONOR 400 ad)
 
 - **Model:** use a real GLB model if available (Sketchfab / TurboSquid ~USD 10-50 for a phone); otherwise build a procedural one at true scale (cm): extruded rounded-rect body with bevel, back-glass plane with a canvas texture (colour gradient + logo), screen plane with a live canvas texture, raised camera island + lens cylinders + iridescent lens domes, side buttons.
