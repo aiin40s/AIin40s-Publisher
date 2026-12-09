@@ -1,0 +1,177 @@
+[
+ {
+  "t": 2.612,
+  "file": "pop/pop_2_7b1f829e.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 4.642,
+  "file": "whoosh/little_whoosh_3_96814a80.wav",
+  "db": -26,
+  "align": "peak",
+  "max": 1.2
+ },
+ {
+  "t": 5.079,
+  "file": "pop/pop_4_1650f4fb.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 9.308,
+  "file": "whoosh/swoosh_3_d81d654b.wav",
+  "db": -26,
+  "align": "peak",
+  "max": 1.2
+ },
+ {
+  "t": 11.202,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 12.289,
+  "file": "pop/pop_2_7b1f829e.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 13.452,
+  "file": "pop/pop_4_1650f4fb.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 15.558,
+  "file": "whoosh/little_whoosh_3_96814a80.wav",
+  "db": -26,
+  "align": "peak",
+  "max": 1.2
+ },
+ {
+  "t": 16.876,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 18.604,
+  "file": "glitch/glitch_01_52980dee.wav",
+  "db": -17,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 21.184,
+  "file": "whoosh/swoosh_3_d81d654b.wav",
+  "db": -26,
+  "align": "peak",
+  "max": 1.2
+ },
+ {
+  "t": 22.426,
+  "file": "pop/pop_2_7b1f829e.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 23.197,
+  "file": "pop/pop_4_1650f4fb.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 24.806,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 27.578,
+  "file": "whoosh/little_whoosh_3_96814a80.wav",
+  "db": -26,
+  "align": "peak",
+  "max": 1.2
+ },
+ {
+  "t": 29.298,
+  "file": "pop/pop_2_7b1f829e.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 33.084,
+  "file": "whoosh/swoosh_3_d81d654b.wav",
+  "db": -26,
+  "align": "peak",
+  "max": 1.2
+ },
+ {
+  "t": 33.204,
+  "file": "pop/pop_4_1650f4fb.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 38.014,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 43.448,
+  "file": "pop/pop_2_7b1f829e.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 46.89,
+  "file": "whoosh/little_whoosh_3_96814a80.wav",
+  "db": -26,
+  "align": "peak",
+  "max": 1.2
+ },
+ {
+  "t": 51.09,
+  "file": "paper/paper_flip_2_wav_43e2d82b.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 53.942,
+  "file": "whoosh/swoosh_3_d81d654b.wav",
+  "db": -26,
+  "align": "peak",
+  "max": 1.2
+ },
+ {
+  "t": 57.884,
+  "file": "pop/pop_4_1650f4fb.wav",
+  "db": -20,
+  "align": "onset",
+  "max": 1.2
+ },
+ {
+  "t": 57.884,
+  "file": "chime/chime_notification_adb6e260.wav",
+  "db": -18,
+  "align": "onset",
+  "max": 1.2
+ }
+]
