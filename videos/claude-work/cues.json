@@ -1,174 +1,174 @@
 [
  {
-  "t": 2.612,
+  "t": 2.004,
   "file": "pop/pop_2_7b1f829e.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 4.642,
+  "t": 3.552,
   "file": "whoosh/little_whoosh_3_96814a80.wav",
   "db": -26,
   "align": "peak",
   "max": 1.2
  },
  {
-  "t": 5.079,
+  "t": 3.964,
   "file": "pop/pop_4_1650f4fb.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 9.308,
+  "t": 7.584,
   "file": "whoosh/swoosh_3_d81d654b.wav",
   "db": -26,
   "align": "peak",
   "max": 1.2
  },
  {
-  "t": 11.202,
+  "t": 9.285,
   "file": "pop/pop_5_6ff2d0e8.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 12.289,
+  "t": 10.246,
   "file": "pop/pop_2_7b1f829e.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 13.452,
+  "t": 11.275,
   "file": "pop/pop_4_1650f4fb.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 15.558,
+  "t": 13.008,
   "file": "whoosh/little_whoosh_3_96814a80.wav",
   "db": -26,
   "align": "peak",
   "max": 1.2
  },
  {
-  "t": 16.876,
+  "t": 14.161,
   "file": "pop/pop_5_6ff2d0e8.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 18.604,
+  "t": 15.363,
   "file": "glitch/glitch_01_52980dee.wav",
   "db": -17,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 21.184,
+  "t": 17.496,
   "file": "whoosh/swoosh_3_d81d654b.wav",
   "db": -26,
   "align": "peak",
   "max": 1.2
  },
  {
-  "t": 22.426,
+  "t": 18.62,
   "file": "pop/pop_2_7b1f829e.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 23.197,
+  "t": 19.303,
   "file": "pop/pop_4_1650f4fb.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 24.806,
+  "t": 20.726,
   "file": "pop/pop_5_6ff2d0e8.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 27.578,
+  "t": 23.04,
   "file": "whoosh/little_whoosh_3_96814a80.wav",
   "db": -26,
   "align": "peak",
   "max": 1.2
  },
  {
-  "t": 29.298,
+  "t": 24.481,
   "file": "pop/pop_2_7b1f829e.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 33.084,
+  "t": 27.528,
   "file": "whoosh/swoosh_3_d81d654b.wav",
   "db": -26,
   "align": "peak",
   "max": 1.2
  },
  {
-  "t": 33.204,
+  "t": 27.648,
   "file": "pop/pop_4_1650f4fb.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 38.014,
+  "t": 31.368,
   "file": "pop/pop_5_6ff2d0e8.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 43.448,
+  "t": 35.76,
   "file": "pop/pop_2_7b1f829e.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 46.89,
+  "t": 38.688,
   "file": "whoosh/little_whoosh_3_96814a80.wav",
   "db": -26,
   "align": "peak",
   "max": 1.2
  },
  {
-  "t": 51.09,
+  "t": 42.302,
   "file": "paper/paper_flip_2_wav_43e2d82b.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 53.942,
+  "t": 44.736,
   "file": "whoosh/swoosh_3_d81d654b.wav",
   "db": -26,
   "align": "peak",
   "max": 1.2
  },
  {
-  "t": 57.884,
+  "t": 47.862,
   "file": "pop/pop_4_1650f4fb.wav",
   "db": -20,
   "align": "onset",
   "max": 1.2
  },
  {
-  "t": 57.884,
+  "t": 47.862,
   "file": "chime/chime_notification_adb6e260.wav",
   "db": -18,
   "align": "onset",
