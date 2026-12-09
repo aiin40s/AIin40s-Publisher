@@ -213,6 +213,16 @@ A talking explainer with no face and almost no footage: the words *are* the pict
 - End: CTA to a specific next video, not "subscribe".
 - Our version: we have no fake proof to show - use real screens of our own process (script, TTS, render, our posted videos and their real stats) and our own motion graphics instead of stock; never invent earnings.
 
+## Animated second-person story (measured on a 14:52 animated "hidden weights" underdog story, 16:9)
+- Narration in second person ("You need forty-one seconds.") - the viewer IS the hero. Short sentences, present tense, 1-2 s each.
+- Cold open = the climax frozen (a 400 lb bar swinging at your neck) + one impossible number ("the band on your wrist weighs 1,000 lb"), then "Three weeks earlier...". The rest of the video pays that frame off.
+- Every superhuman beat is backed by one real-sounding science fact in one line ("Bone grows where it is loaded", "a push is only as strong as your grip on the ground, and grip is weight", reaction-time / finger-snap numbers). Fact -> feat. This is what makes fantasy feel earned and keeps smart viewers.
+- Setups and payoffs: plum stone flicked daily -> catches bullets; "not ready" repeated -> "I'm ready"; gold tape -> reveals the killer; countdown card ("FINALS: 21 DAYS" -> "TODAY") as the act clock.
+- Recurring prop = the 1000 LB band, shown in close-up at every turn; numbers appear as in-world signs (scoreboards, plates, chalk), not captions.
+- Mid-roll CTA inside the story voice: "Subscribe. It weighs nothing." - matches the theme, ~7:40.
+- Pictures: a new shot every ~1.5 s (576 cuts / 892 s), lots of close-ups of hands/eyes/props, white blank-faced hero so any viewer fits in.
+- Our version: original story and characters only (never their plot/hero); the stickman rig + three.js can carry a 60-90 s short of this structure; a 15-min episode is out of scope for now.
+
 ## Stats to judge a Short by (same source)
 - **Stayed to watch vs swiped away** = the hook's grade; ~70/100 is a good start → if low, fix the first second.
 - **Average percentage viewed** - 100%+ means people watched it all and some twice (tight script + loop push it up).
