@@ -42,6 +42,19 @@ Structure, with rough timing for a ~50 s video:
 
 Rules: short sentences (one breath each), spoken Egyptian Arabic unless asked otherwise, one idea per sentence, ~2.3 words/second for Arabic VO. Count words against duration.
 
+**For a story short (the six steps the viral ones share - from "mr miro", a study of 17 channels / ~800 Shorts; his numbers, not ours):**
+1. **Start with the most surprising thing** - the price tag, the dragon, the $95,000 cheque. No intro, no "hi guys": the first second decides.
+2. **Who + what's at stake in one sentence.**
+3. **The problem** - someone doubts it, laughs at it, or a rule makes it impossible.
+4. **The twist** nobody sees coming.
+5. **The answer at the end, as the reward** - never at the start.
+6. **Loop it** - the last sentence leads back into the first, so people watch twice without noticing.
+Extra rules: 35-60 s; cut any sentence that doesn't move the story; one video = one story (no "story, then a lesson"); the picture must tell the story on mute; "ask a question → absurd answer → real answer" is a reliable beat. Before posting ask: *"if this wasn't mine, would I watch it?"*
+
+**Topic & title = a curiosity gap.** Topics that kept winning: something ordinary that caused something huge; someone everyone laughed at who turned out right; someone who found a clever loophole; the hidden reason behind an everyday thing; what normal life was really like in the past; a world with one strange rule. The viewer must have *seen, used or lived* it. Famous stories everyone knows lose. Title test: "The science behind slot machines" names a topic (no gap); "The ancient jar that warned an empire" makes you ask *what jar? warned about what?* **Friends test:** tell the idea in one line - "wait, what, how?" = make it; "oh, okay" = next idea. Timing multiplies a topic (post a few days before the holiday / launch it's about).
+
+**Recipes (structures) that keep working** - same steps, new ingredients: "In this town, every ___" · "A world with one strange rule" (show the rule in the first second, escalate it, show what it does to people, end on a twist) · "Why the ___ that ___" · "What if ___" · "Then vs now vs the future". Take the recipe, not someone's dish.
+
 ### 4. Storyboard / shot list
 Output a table, one row per shot (typically 8-15 shots for 50 s; 2-5 s each):
 
@@ -176,6 +189,27 @@ Name the effect per shot so it can be built and reused. Names seen on the refere
 - **Letter Dive** - camera flies into a letter or screen to enter the next scene.
 - **Comment Drop / Voice Note / Post Wall** - social-UI elements (comments, voice notes, posts) dropping in as proof.
 - **Blow Away** - text or objects scatter like dust on the exit ("let go").
+
+## Kinetic-typography explainer style (measured on mr miro's "How to Actually Go Viral on YouTube Shorts", 14 min, 16:9)
+
+A talking explainer with no face and almost no footage: the words *are* the picture. It holds 14 minutes on a white page.
+- **Look:** off-white background (#f4f5f5), near-black heavy grotesk (Inter/Helvetica-style, 800-900), ONE highlight colour (marker yellow #ffd400) behind 1-2 key words per line, ONE data colour (blue #1f5bff) for big numbers and "good" results, red only for bad numbers. Thin line icons (people, phone, brain, bank, lightbulb). Small phone mockups show the example Shorts with their view count under them. White rounded cards with a very soft shadow hold lists.
+- **Word-by-word reveal synced to the VO:** each word appears as it's spoken, entering from slightly below/right, blurred and light grey, settling sharp and black in ~0.15-0.2 s. The keyword lands last, then the yellow marker **wipes in behind it** (left→right, ~0.2 s).
+- **Correct, don't replace:** when the VO contradicts something ("the secret isn't *how your video looks*"), a strikethrough draws across the old phrase, the phrase shrinks and slides up as context, and the new statement builds underneath ("it's WHAT YOUR VIDEO IS ABOUT").
+- **Lists build in place (progressive disclosure):** item 1 is a big card; when item 2 arrives, item 1 compresses into a small row above it, and so on. The viewer always sees where they are in the list. Recap at the end = the same checklist ticking item by item.
+- **Numbers are the drama:** big counters (3,700 subscribers → 6.8M views) count up, with a tiny bar chart beside them; before/after pairs side by side ("~150K" → "33M", "4K views" vs "24K views").
+- **Chapter system:** a black full-screen title card per chapter ("STEP 2 / THE TOPIC"), and a **persistent progress bar** at the bottom with all chapter names (NICHE · TOPIC · SCRIPT · STRUCTURES · STATS · YOURS), the current one bold with a fill line. Viewers know how much is left, which keeps long videos watched.
+- **Concepts as tiny diagrams:** "curiosity gap" = brain + two boxes (what you know / what you want to know) with a gap between; "view jail" = small crowd → bigger crowd → stuck at 30K; retention = a line graph with a red arrow where it drops.
+- **Voice:** ~157 words/min (2.6 words/s), very short sentences, ~12 short pauses (≈0.3 s) per minute, voice only (bass share ~5% - no music bed, or nearly inaudible). Rhythm devices: question → answer ("Why? Because…"), contrast pairs ("The animation didn't change. The idea did."), proof by numbers in every claim, honest admissions ("I'll be honest… then I checked"), signposting ("Step one. Your niche."), and a soft community CTA at the end.
+- **How to build it with our pipeline:** an HTML page where every word is a `<span>` with its start time from the VO transcript (faster-whisper `word_timestamps=True`), `render(t)` sets each word's opacity/blur/translate from its start time; highlight = a `::before` bar whose `scaleX` animates; strikethrough = a 3 px bar with `scaleX`; cards = flex column where older items get a `compact` style. For 9:16 Shorts: one sentence per screen, words 90-120 px, keyword marker + one icon or number per screen.
+
+## Stats to judge a Short by (same source)
+- **Stayed to watch vs swiped away** = the hook's grade; ~70/100 is a good start → if low, fix the first second.
+- **Average percentage viewed** - 100%+ means people watched it all and some twice (tight script + loop push it up).
+- **Retention graph** - where it drops, that sentence is boring: fix or cut it.
+- New videos go to a small group, then bigger ones; many stall around ~30K views when they reach people who don't know you - only a strong hook and watch-to-the-end get past it. Don't judge an idea by a new channel's numbers (same idea: 357K on one channel, <2K on another).
+- Best free lesson: sort your own videos by views, compare top 3 vs bottom 3 (first second, topic, title, length, twist).
+- Make every template your own (characters, voice, edits): channels posting the same template output get demonetised; showing a real person behind the work got monetisation back.
 
 ## Hook formulas that worked
 
