@@ -1,0 +1,261 @@
+[
+ {
+  "t": 0,
+  "file": "pop/pop_2_7b1f829e.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 1.5,
+  "file": "pop/pop_4_1650f4fb.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 2.423,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 4.365,
+  "file": "pop/pop_2_7b1f829e.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 4.631,
+  "file": "impact/cinematic_impact_2e291c8c.wav",
+  "db": -19,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 5.576,
+  "file": "pop/pop_4_1650f4fb.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 9.793,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 11.826,
+  "file": "impact/cinematic_impact_2e291c8c.wav",
+  "db": -19,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 12.86,
+  "file": "whoosh/little_whoosh_3_96814a80.wav",
+  "db": -22,
+  "align": "peak",
+  "max": 1.5
+ },
+ {
+  "t": 12.96,
+  "file": "impact/cinematic_impact_2e291c8c.wav",
+  "db": -19,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 16.494,
+  "file": "click/pen_click_3214bac4.wav",
+  "db": -18,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 17.165,
+  "file": "pop/pop_2_7b1f829e.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 18.224,
+  "file": "whoosh/swoosh_3_d81d654b.wav",
+  "db": -22,
+  "align": "peak",
+  "max": 1.5
+ },
+ {
+  "t": 18.324,
+  "file": "impact/cinematic_impact_2e291c8c.wav",
+  "db": -19,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 20.295,
+  "file": "pop/pop_4_1650f4fb.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 22.448,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 24.284,
+  "file": "whoosh/little_whoosh_3_96814a80.wav",
+  "db": -22,
+  "align": "peak",
+  "max": 1.5
+ },
+ {
+  "t": 24.384,
+  "file": "impact/cinematic_impact_2e291c8c.wav",
+  "db": -19,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 27.536,
+  "file": "pop/pop_2_7b1f829e.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 28.265,
+  "file": "impact/cinematic_impact_2e291c8c.wav",
+  "db": -19,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 28.265,
+  "file": "pop/pop_4_1650f4fb.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 29.33,
+  "file": "impact/cinematic_impact_2e291c8c.wav",
+  "db": -19,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 30.68,
+  "file": "whoosh/swoosh_3_d81d654b.wav",
+  "db": -22,
+  "align": "peak",
+  "max": 1.5
+ },
+ {
+  "t": 30.78,
+  "file": "impact/cinematic_impact_2e291c8c.wav",
+  "db": -19,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 32.682,
+  "file": "click/sfx_ui_button_click_ea9dc47e.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 32.902,
+  "file": "click/ui_button_click_d3ab488b.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 33.122,
+  "file": "click/sfx_ui_button_click_ea9dc47e.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 33.342,
+  "file": "click/ui_button_click_d3ab488b.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 33.562,
+  "file": "click/sfx_ui_button_click_ea9dc47e.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 33.782,
+  "file": "click/ui_button_click_d3ab488b.wav",
+  "db": -24,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 33.943,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 38.06,
+  "file": "chime/chime_notification_adb6e260.wav",
+  "db": -18,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 38.34,
+  "file": "impact/cinematic_impact_2e291c8c.wav",
+  "db": -19,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 38.44,
+  "file": "pop/pop_2_7b1f829e.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 42.456,
+  "file": "pop/pop_4_1650f4fb.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 44.508,
+  "file": "pop/pop_5_6ff2d0e8.wav",
+  "db": -21,
+  "align": "onset",
+  "max": 1.5
+ },
+ {
+  "t": 45.538,
+  "file": "chime/chime_notification_adb6e260.wav",
+  "db": -18,
+  "align": "onset",
+  "max": 1.5
+ }
+]

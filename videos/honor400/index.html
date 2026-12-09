@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:Cairo;src:url(a/cairo-ar.woff2) format('woff2');font-weight:200 1000;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFC,U+200C-200E;}
+@font-face{font-family:Cairo;src:url(a/cairo-lat.woff2) format('woff2');font-weight:200 1000;}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#07070a}
+body{font-family:Cairo,Inter,sans-serif;color:#f4efe8}
+#stage{position:absolute;inset:0;overflow:hidden;background:radial-gradient(120% 70% at 50% 45%,#1a1610 0%,#0a0908 55%,#050505 100%)}
+.scene{position:absolute;inset:0;opacity:0}
+.abs{position:absolute}
+.c{left:50%;transform:translateX(-50%)}
+.gold{color:#e8c48f}
+.sticker{position:absolute;top:150px;left:50%;transform:translateX(-50%);background:#fff;color:#111;font-weight:800;font-size:44px;padding:10px 30px;border-radius:14px;white-space:nowrap;direction:rtl;z-index:50;box-shadow:0 8px 30px rgba(0,0,0,.4)}
+.big{font-weight:900;line-height:1}
+.ar{direction:rtl}
+.chip{position:absolute;right:90px;background:rgba(255,255,255,.07);border:1.5px solid rgba(232,196,143,.45);border-radius:26px;padding:18px 34px;font-size:46px;font-weight:700;direction:rtl;backdrop-filter:blur(8px);white-space:nowrap}
+.chip b{color:#e8c48f;font-weight:900}
+.card{position:absolute;left:110px;width:860px;height:150px;border-radius:30px;background:linear-gradient(135deg,rgba(255,255,255,.10),rgba(255,255,255,.03));border:1.5px solid rgba(232,196,143,.35);display:flex;align-items:center;justify-content:space-between;padding:0 50px;direction:rtl}
+.card .k{font-size:40px;color:#bdb3a6;font-weight:600}
+.card .v{font-size:54px;font-weight:900;color:#fff;direction:ltr}
+.ring{position:absolute;border-radius:50%;border:3px solid #e8c48f}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;z-index:60}
+#grain{position:absolute;inset:0;z-index:70;pointer-events:none;opacity:.06;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='200' height='200'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/></filter><rect width='200' height='200' filter='url(%23n)'/></svg>")}
+</style>
+</head>
+<body>
+<div id="stage">
+  <div class="sticker">Claude عمل الإعلان ده 🔥</div>
+
+  <!-- S1 hook -->
+  <div class="scene" id="s1">
+    <div class="abs c big gold" id="s1num" style="top:610px;font-size:400px;letter-spacing:-10px">0</div>
+    <div class="abs c big" id="s1mp" style="top:1040px;font-size:120px;white-space:nowrap">ميجابكسل</div>
+    <div class="abs c ar" id="s1a" style="top:1260px;font-size:64px;font-weight:700;color:#bdb3a6;white-space:nowrap">مش كاميرا احترافية.</div>
+    <div class="abs c ar big" id="s1b" style="top:1360px;font-size:96px;white-space:nowrap">ده موبايل.</div>
+  </div>
+
+  <!-- S2 reveal -->
+  <div class="scene" id="s2">
+    <div class="ring" id="s2ring" style="left:540px;top:900px;width:10px;height:10px"></div>
+    <img class="abs" id="s2phone" src="a/back.png" style="left:115px;top:480px;width:850px">
+    <div class="abs c" id="s2title" style="top:1560px;font-size:110px;font-weight:900;letter-spacing:18px;white-space:nowrap;direction:ltr"></div>
+  </div>
+
+  <!-- S3 camera -->
+  <div class="scene" id="s3">
+    <div class="abs" id="s3wrap" style="left:115px;top:480px;width:850px;height:1104px;transform-origin:24% 23%">
+      <img src="a/back.png" style="width:850px">
+    </div>
+    <div class="abs" id="s3shade" style="inset:0;background:linear-gradient(180deg,rgba(0,0,0,0) 40%,rgba(0,0,0,.85) 75%)"></div>
+    <div class="chip" id="c1" style="top:1180px"><b>200MP</b> كاميرا رئيسية + OIS</div>
+    <div class="chip" id="c2" style="top:1300px"><b>12MP</b> واسعة 112°</div>
+    <div class="chip" id="c3" style="top:1420px"><b>50MP</b> سيلفي</div>
+    <div class="chip" id="c4" style="top:1540px">تصوير <b>4K</b></div>
+  </div>
+
+  <!-- S4 thin -->
+  <div class="scene" id="s4">
+    <div class="abs" style="left:0;top:420px;width:1080px;height:1100px;perspective:1600px">
+      <img id="s4phone" src="a/front.png" style="position:absolute;left:290px;top:40px;width:500px;transform-origin:50% 50%">
+    </div>
+    <div class="abs" id="s4lineL" style="top:980px;height:4px;background:#e8c48f"></div>
+    <div class="abs c big gold" id="s4num" style="top:1460px;font-size:190px;direction:ltr;white-space:nowrap">0.0 mm</div>
+    <div class="abs c ar" id="s4w" style="top:1680px;font-size:58px;font-weight:700;color:#bdb3a6;white-space:nowrap">ووزنه 184 جرام بس</div>
+  </div>
+
+  <!-- S5 display -->
+  <div class="scene" id="s5">
+    <div class="abs" id="s5glow" style="left:90px;top:420px;width:900px;height:1100px;border-radius:50%;background:radial-gradient(closest-side,rgba(255,170,120,.55),rgba(255,120,80,0));filter:blur(40px)"></div>
+    <img class="abs" id="s5phone" src="a/front.png" style="left:190px;top:400px;width:700px">
+    <div class="abs c big" id="s5num" style="top:1420px;font-size:210px;direction:ltr;white-space:nowrap">0</div>
+    <div class="abs c ar" id="s5lbl" style="top:1650px;font-size:46px;font-weight:700;white-space:nowrap">نِت سطوع · شاشة <span style="direction:ltr;unicode-bidi:isolate">6.55" AMOLED 120Hz</span></div>
+  </div>
+
+  <!-- S6 battery -->
+  <div class="scene" id="s6">
+    <div class="abs" id="s6wrap" style="left:340px;top:300px;width:400px;height:1068px">
+      <div class="abs" id="s6fill" style="left:16px;top:13px;width:368px;height:807px;border-radius:43px;overflow:hidden;background:#fff">
+        <div class="abs" id="s6liq" style="left:0;right:0;bottom:0;height:0;background:linear-gradient(0deg,#c99a52,#f3d9a8)"></div>
+        <div class="abs big" id="s6pct" style="left:0;right:0;top:330px;text-align:center;font-size:110px;color:#2a2217;direction:ltr">0%</div>
+      </div>
+      <img src="a/charge.png" style="position:absolute;left:0;top:0;width:400px">
+    </div>
+    <div class="abs c big gold" id="s6a" style="top:1420px;font-size:150px;direction:ltr;white-space:nowrap">6000mAh</div>
+    <div class="abs c ar" id="s6b" style="top:1610px;font-size:60px;font-weight:700;white-space:nowrap">شحن <span class="gold" style="direction:ltr;unicode-bidi:isolate">80W</span> · 40% في 15 دقيقة</div>
+  </div>
+
+  <!-- S7 chip -->
+  <div class="scene" id="s7">
+    <div class="ring" id="s7ring" style="left:340px;top:420px;width:400px;height:400px"></div>
+    <div class="abs c big" id="s7t" style="top:530px;font-size:68px;direction:ltr;white-space:nowrap;text-align:center">Snapdragon<br><span class="gold" style="font-size:96px">7 Gen 3</span></div>
+    <div class="card" id="k1" style="top:950px"><span class="k">الرامات</span><span class="v">12GB</span></div>
+    <div class="card" id="k2" style="top:1130px"><span class="k">المساحة</span><span class="v">512GB</span></div>
+    <div class="card" id="k3" style="top:1310px"><span class="k">تحديثات أندرويد</span><span class="v">6</span></div>
+    <div class="card" id="k4" style="top:1490px"><span class="k">ضد المية والتراب</span><span class="v">IP66</span></div>
+  </div>
+
+  <!-- S8 colors -->
+  <div class="scene" id="s8">
+    <div class="abs c ar big" id="s8t" style="top:470px;font-size:100px;white-space:nowrap">اختار <span class="gold">لونك</span></div>
+    <img class="abs" id="q0" src="a/gold.png" style="top:760px;width:210px">
+    <img class="abs" id="q1" src="a/gary.png" style="top:760px;width:210px">
+    <img class="abs" id="q2" src="a/blue.png" style="top:760px;width:210px">
+    <img class="abs" id="q3" src="a/black.png" style="top:760px;width:210px">
+    <div class="abs ar" id="n0" style="top:1260px;width:240px;text-align:center;font-size:44px;font-weight:700">ذهبي</div>
+    <div class="abs ar" id="n1" style="top:1260px;width:240px;text-align:center;font-size:44px;font-weight:700">فضي</div>
+    <div class="abs ar" id="n2" style="top:1260px;width:240px;text-align:center;font-size:44px;font-weight:700">أزرق</div>
+    <div class="abs ar" id="n3" style="top:1260px;width:240px;text-align:center;font-size:44px;font-weight:700">أسود</div>
+  </div>
+
+  <!-- S9 let go -->
+  <div class="scene" id="s9">
+    <img class="abs" id="s9phone" src="a/back.png" style="left:115px;top:420px;width:850px">
+    <div class="abs c" id="s9title" style="top:1380px;font-size:120px;font-weight:900;letter-spacing:18px;direction:ltr;white-space:nowrap">HONOR 400</div>
+    <div class="abs c ar" id="s9cta" style="top:1560px;font-size:48px;font-weight:800;white-space:nowrap;background:#e8c48f;color:#111;padding:14px 40px;border-radius:20px">اكتب «هونر» في الكومنت وأبعتلك المقارنة</div>
+    <div class="abs c ar" id="s9note" style="top:1720px;font-size:30px;color:#8d857a;white-space:nowrap">إعلان غير رسمي · المواصفات حسب السوق</div>
+  </div>
+
+  <div id="flash"></div>
+  <div id="grain"></div>
+</div>
+
+<script>
+const $=id=>document.getElementById(id);
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const lin=(t,a,b)=>cl((t-a)/(b-a));
+const eo=x=>1-Math.pow(1-x,3);            // easeOutCubic
+const eox=x=>x>=1?1:1-Math.pow(2,-10*x);  // easeOutExpo
+const eio=x=>x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const L=(a,b,p)=>a+(b-a)*p;
+// scene windows [in,out]; 0.35 s crossfade
+const S={s1:[0,3.4],s2:[3.4,7.0],s3:[7.0,11.0],s4:[11.0,14.2],s5:[14.2,18.0],s6:[18.0,21.6],s7:[21.6,24.8],s8:[24.8,27.8],s9:[27.8,32.0]};
+const F=0.35;
+function vis(t,[a,b],last){const i=a===0?1:lin(t,a-F/2,a+F/2);const o=last?1:1-lin(t,b-F/2,b+F/2);return i*o}
+function set(id,css){const e=$(id);for(const k in css)e.style[k]=css[k]}
+function T(e,x,y,s=1,r=0){return `translate(${x}px,${y}px) scale(${s}) rotate(${r}deg)`}
+
+function render(t){
+  const keys=Object.keys(S);
+  keys.forEach((k,i)=>{$(k).style.opacity=vis(t,S[k],i===keys.length-1)});
+
+  // S1 hook: count 0->200, hold, two lines, impact
+  {const p=eo(lin(t,.15,1.5));$('s1num').textContent=Math.round(200*p);
+   set('s1num',{transform:`translateX(-50%) scale(${L(.85,1,p)})`});
+   const m=eo(lin(t,1.4,1.8));set('s1mp',{opacity:m,transform:`translateX(-50%) translateY(${L(40,0,m)}px)`});
+   const a=eo(lin(t,2.0,2.3));set('s1a',{opacity:a,transform:`translateX(-50%) translateY(${L(30,0,a)}px)`});
+   const b=eox(lin(t,2.55,2.75));set('s1b',{opacity:b,transform:`translateX(-50%) scale(${L(1.6,1,b)})`});
+   $('flash').style.opacity=(t>2.55&&t<2.68)?0.85*(1-lin(t,2.55,2.68)):0;}
+
+  // S2 reveal: ring expands, phone flies up & settles, title types in
+  {const r=eo(lin(t,3.4,4.6));const d=L(10,1100,r);
+   set('s2ring',{width:d+'px',height:d+'px',left:(540-d/2)+'px',top:(1030-d/2)+'px',opacity:L(1,.25,r)});
+   const p=eox(lin(t,3.5,4.7));const fl=Math.sin((t-4.7)*1.6)*8*lin(t,4.7,5.2);
+   set('s2phone',{transform:`translateY(${L(1100,0,p)+fl}px) rotate(${L(-28,0,p)}deg) scale(${L(.7,1,p)})`});
+   const n=Math.floor(lin(t,4.6,5.5)*9);$('s2title').textContent='HONOR 400'.slice(0,n);}
+
+  // S3 camera: push into module, then chips
+  {const p=eio(lin(t,7.0,8.3));const s=L(1,2.3,p)+0.04*lin(t,8.3,11);
+   set('s3wrap',{transform:`scale(${s})`});
+   set('s3shade',{opacity:lin(t,8.0,8.6)});
+   ['c1','c2','c3','c4'].forEach((c,i)=>{const q=eox(lin(t,8.4+i*.45,8.9+i*.45));set(c,{opacity:q,transform:`translateX(${L(260,0,q)}px)`})});}
+
+  // S4 thin: phone turns to its side, measuring line, counter 7.3
+  {const p=eio(lin(t,11.1,12.4));set('s4phone',{transform:`rotateY(${L(0,84,p)}deg)`});
+   const w=eo(lin(t,12.3,12.9));const lw=L(0,700,w);set('s4lineL',{left:(540-lw/2)+'px',width:lw+'px',opacity:w});
+   const n=eo(lin(t,12.4,13.4));$('s4num').textContent=(7.3*n).toFixed(1)+' mm';set('s4num',{opacity:lin(t,12.3,12.5)});
+   const g=eo(lin(t,13.2,13.6));set('s4w',{opacity:g,transform:`translateX(-50%) translateY(${L(30,0,g)}px)`});}
+
+  // S5 display: rise, glow pulse, nits counter
+  {const p=eox(lin(t,14.2,15.2));set('s5phone',{transform:`translateY(${L(500,0,p)}px) rotate(${L(12,0,p)}deg)`});
+   set('s5glow',{opacity:L(.2,1,lin(t,15.0,16.2))*(0.85+0.15*Math.sin(t*5))});
+   const n=eo(lin(t,15.0,16.4));$('s5num').textContent=Math.round(5000*n).toLocaleString('en');
+   set('s5num',{opacity:lin(t,14.9,15.1)});
+   const l=eo(lin(t,16.3,16.7));set('s5lbl',{opacity:l,transform:`translateX(-50%) translateY(${L(30,0,l)}px)`});}
+
+  // S6 battery: liquid fills screen
+  {const p=eio(lin(t,18.4,20.4));$('s6liq').style.height=(807*p)+'px';$('s6pct').textContent=Math.round(100*p)+'%';
+   const a=eox(lin(t,18.2,18.9));set('s6wrap',{transform:`translateY(${L(300,0,a)}px)`});
+   const b=eo(lin(t,19.6,20.0));set('s6a',{opacity:b,transform:`translateX(-50%) scale(${L(1.3,1,b)})`});
+   const c=eo(lin(t,20.3,20.7));set('s6b',{opacity:c,transform:`translateX(-50%) translateY(${L(30,0,c)}px)`});}
+
+  // S7 chip: orbit ring + cards cloned in
+  {const r=lin(t,21.6,24.8);set('s7ring',{transform:`rotate(${r*180}deg) scale(${L(.6,1,eo(lin(t,21.6,22.4)))})`,borderStyle:'dashed'});
+   const h=eo(lin(t,21.7,22.3));set('s7t',{opacity:h,transform:`translateX(-50%) scale(${L(.8,1,h)})`});
+   ['k1','k2','k3','k4'].forEach((k,i)=>{const q=eox(lin(t,22.4+i*.35,22.9+i*.35));set(k,{opacity:q,transform:`translateY(${L(-180*(i+1),0,q)}px)`})});}
+
+  // S8 colors: four backs fan out from centre (clone row)
+  {const h=eo(lin(t,24.8,25.4));set('s8t',{opacity:h,transform:`translateX(-50%) translateY(${L(-40,0,h)}px)`});
+   const xs=[790,560,330,100];
+   [0,1,2,3].forEach(i=>{const q=eox(lin(t,25.2+i*.2,25.9+i*.2));const x=L(435,xs[i],q);
+     set('q'+i,{left:x+'px',opacity:lin(t,25.1+i*.2,25.3+i*.2),transform:`translateY(${Math.sin(t*2+i)*10}px) rotate(${L(0,(i-1.5)*3,q)}deg)`});
+     set('n'+i,{left:(x-15)+'px',opacity:eo(lin(t,26.2+i*.15,26.6+i*.15))});});}
+
+  // S9 let go: slow pull back, title, CTA, fade out
+  {const p=eo(lin(t,27.8,32));set('s9phone',{transform:`scale(${L(1.05,.8,p)}) translateY(${L(0,-40,p)}px) rotate(${L(-3,3,p)}deg)`});
+   const a=eo(lin(t,28.4,29.0));set('s9title',{opacity:a,letterSpacing:L(40,18,a)+'px'});
+   const b=eox(lin(t,29.2,29.6));set('s9cta',{opacity:b,transform:`translateX(-50%) scale(${L(.8,1,b)})`});
+   set('s9note',{opacity:lin(t,29.8,30.3)});
+   $('stage').style.filter=`brightness(${1-lin(t,31.2,32)})`;}
+}
+window.render=render;render(0);
+</script>
+</body>
+</html>
