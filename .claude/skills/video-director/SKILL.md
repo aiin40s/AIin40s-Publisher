@@ -203,6 +203,16 @@ A talking explainer with no face and almost no footage: the words *are* the pict
 - **Voice:** ~157 words/min (2.6 words/s), very short sentences, ~12 short pauses (≈0.3 s) per minute, voice only (bass share ~5% - no music bed, or nearly inaudible). Rhythm devices: question → answer ("Why? Because…"), contrast pairs ("The animation didn't change. The idea did."), proof by numbers in every claim, honest admissions ("I'll be honest… then I checked"), signposting ("Step one. Your niche."), and a soft community CTA at the end.
 - **How to build it with our pipeline:** an HTML page where every word is a `<span>` with its start time from the VO transcript (faster-whisper `word_timestamps=True`), `render(t)` sets each word's opacity/blur/translate from its start time; highlight = a `::before` bar whose `scaleX` animates; strikethrough = a 3 px bar with `scaleX`; cards = flex column where older items get a `compact` style. For 9:16 Shorts: one sentence per screen, words 90-120 px, keyword marker + one icon or number per screen.
 
+## Faceless "steps" explainer (measured on George Clicks' "How YouTube Will Change Your Life", 3:36, 16:9)
+- Pace: ~141 cuts in 216 s = a new picture every ~1.5 s. Voice never stops; pictures carry no story of their own, they illustrate the last few words (says "camera" -> camera, says "bored" -> bored face).
+- Hook = proof first: a real earnings screenshot + one huge word ($10K, 6 MONTHS, EVERY $100) in the first 8 s, then "here's how you can make that happen" at 0:18. The promise lands before the first step.
+- Spine = numbered steps on black cards ("STEP 1", "STEP 2"), each step: what to do -> the free tool -> one honest tip. Lowers the bar ("any mic, even your phone").
+- On-screen text = one or two heavy white words with a dark outline / glow, never full sentences. Chalk-style or highlighted phrase only for the moral ("Quality over Quantity!").
+- Visual sources: stock b-roll, real UI screen recordings (ChatGPT typing, Audacity, Canva, upload page), logos of tools/brands, counters ticking up (views, followers).
+- Second half turns from "how" to "what's next" (networking, sponsors, affiliate, outsourcing) - keeps a 3-minute video from being one long list.
+- End: CTA to a specific next video, not "subscribe".
+- Our version: we have no fake proof to show - use real screens of our own process (script, TTS, render, our posted videos and their real stats) and our own motion graphics instead of stock; never invent earnings.
+
 ## Stats to judge a Short by (same source)
 - **Stayed to watch vs swiped away** = the hook's grade; ~70/100 is a good start → if low, fix the first second.
 - **Average percentage viewed** - 100%+ means people watched it all and some twice (tight script + loop push it up).
