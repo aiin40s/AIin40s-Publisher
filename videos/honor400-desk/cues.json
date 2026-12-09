@@ -1,0 +1,133 @@
+[
+ {
+  "t": 2.0,
+  "file": "click/pen_click_3214bac4.wav",
+  "db": -14,
+  "align": "onset"
+ },
+ {
+  "t": 2.45,
+  "file": "whoosh/swipe_whoosh_b7ae7822.wav",
+  "db": -11,
+  "align": "peak"
+ },
+ {
+  "t": 2.97,
+  "file": "camera/c220_camera_shutter_release_wav_35299573.wav",
+  "db": -7,
+  "align": "onset"
+ },
+ {
+  "t": 3.55,
+  "file": "whoosh/swoosh_3_d81d654b.wav",
+  "db": -13,
+  "align": "peak"
+ },
+ {
+  "t": 3.95,
+  "file": "foley/desk_thud_wav_d433de54.wav",
+  "db": -6,
+  "align": "onset"
+ },
+ {
+  "t": 4.0,
+  "file": "click/pen_click_2_b5750090.wav",
+  "db": -14,
+  "align": "onset",
+  "max": 0.4
+ },
+ {
+  "t": 4.1,
+  "file": "chime/wind_chime_g_003_wav_435c172f.wav",
+  "db": -19,
+  "align": "onset"
+ },
+ {
+  "t": 6.0,
+  "file": "click/pen_click_3214bac4.wav",
+  "db": -14,
+  "align": "onset"
+ },
+ {
+  "t": 6.45,
+  "file": "whoosh/space_swoosh_brighter_7941e04f.wav",
+  "db": -11,
+  "align": "peak"
+ },
+ {
+  "t": 6.7,
+  "file": "chime/fantasy_ui_button_3_wav_4beec0d4.wav",
+  "db": -19,
+  "align": "onset"
+ },
+ {
+  "t": 7.05,
+  "file": "whoosh/13th_whoosh_swing_sound_416a411f.wav",
+  "db": -14,
+  "align": "peak"
+ },
+ {
+  "t": 7.85,
+  "file": "foley/thud1_wav_99d31884.wav",
+  "db": -6,
+  "align": "onset"
+ },
+ {
+  "t": 8.0,
+  "file": "click/pen_click_2_b5750090.wav",
+  "db": -14,
+  "align": "onset",
+  "max": 0.4
+ },
+ {
+  "t": 8.05,
+  "file": "riser/energy_riser_dd07153a.wav",
+  "db": -13,
+  "align": "onset",
+  "max": 0.6
+ },
+ {
+  "t": 8.85,
+  "file": "whoosh/hi_speed_electronic_whoosh_1_wav_7150994d.wav",
+  "db": -7,
+  "align": "peak"
+ },
+ {
+  "t": 9.0,
+  "file": "ambience/wind_gust_0346629e.wav",
+  "db": -4,
+  "align": "onset",
+  "max": 2.2
+ },
+ {
+  "t": 10.5,
+  "file": "whoosh/little_whoosh_3_96814a80.wav",
+  "db": -7,
+  "align": "peak"
+ },
+ {
+  "t": 10.9,
+  "file": "impact/cinematic_impact_2e291c8c.wav",
+  "db": -8,
+  "align": "onset",
+  "max": 1.6
+ },
+ {
+  "t": 11.6,
+  "file": "foley/desk_thud_wav_d433de54.wav",
+  "db": -5,
+  "align": "onset"
+ },
+ {
+  "t": 12.0,
+  "file": "chime/chime_notification_adb6e260.wav",
+  "db": -15,
+  "align": "onset"
+ },
+ {
+  "t": 12.8,
+  "file": "pop/pop_2_7b1f829e.wav",
+  "db": -14,
+  "align": "onset"
+ }
+]

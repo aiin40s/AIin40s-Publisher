@@ -47,8 +47,8 @@ add(sfx,wind,9.0,1.6); add(sfx,whoosh(.4),10.35,2.0)                        # th
 add(sfx,riser(.3),10.7,0.5); add(sfx,thud(),11.6,1.0)                       # white flash -> lands back
 x=T(1.5); add(sfx,sum(np.sin(2*np.pi*f*x) for f in (587,880,1175))*np.exp(-x*2.5)*0.12,12.0)  # logo chime
 # sky section: music thins out (keys only) - kicks drop back in on landing
-mus*=1-0.5*((t>9.0)&(t<11.0))
-out=mus+sfx
+mus*=1-0.15*((t>9.0)&(t<11.0))
+out=mus if '--music-only' in sys.argv else mus+sfx
 out=np.tanh(out*1.6)/1.6
 out*=np.clip(t/0.05,0,1)*np.clip((D-t)/0.25,0,1)
 out/=np.max(np.abs(out))*1.1
