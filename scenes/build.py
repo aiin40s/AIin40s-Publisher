@@ -9,6 +9,7 @@ from PIL import Image, ImageDraw, ImageFont
 HERE = os.path.dirname(os.path.abspath(__file__))
 FONT = "/usr/share/fonts/truetype/noto/NotoSansArabic-Bold.ttf"
 W, H, FPS = 720, 1280, 25
+VOICE = os.environ.get("VOICE", "ja")
 
 # image, seconds, motion, [(audio, start_sec)], subtitle, sfx
 SCENES = [
@@ -103,7 +104,7 @@ def render_scene(i, sc, tmp):
     for p in sub_pngs:
         cmd += ["-loop", "1", "-i", p]
     for a, _ in audios:
-        cmd += ["-i", os.path.join(HERE, a)]
+        cmd += ["-i", os.path.join(HERE, VOICE, a)]
     cmd += ["-f", "lavfi", "-t", str(dur), "-i", f"aevalsrc='{sfx_expr(sfx, dur)}':s=44100:c=mono"]
     cmd += ["-f", "lavfi", "-t", str(dur), "-i", "anoisesrc=c=pink:a=0.22:r=44100"]
     ns, na = len(sub_pngs), len(audios)
